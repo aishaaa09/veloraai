@@ -1,6 +1,7 @@
+import os
 from groq import Groq
 
-API_KEY = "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"
+API_KEY = os.environ.get("GROQ_API_KEY")
 
 client = Groq(api_key=API_KEY)
 
